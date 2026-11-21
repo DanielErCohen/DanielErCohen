@@ -44,7 +44,7 @@ I fell in love with AI in Nov '24 and started with an AI-led recipe app and meal
 
 ## About and contact
 
-I share [how I organize my second brain](https://danielercohen.github.io/ai-pm/personal/), with a PARA folder map, a template to borrow and a small reading selection.
+I share [how I organize my second brain](https://danielercohen.github.io/ai-pm/personal/), with a folder map in four parts (projects, areas, resources, archive), a template to borrow and a small reading selection.
 
 [Message me on LinkedIn](https://www.linkedin.com/in/danielercohen) about a tool, feedback or a plan you want to talk through.
 
