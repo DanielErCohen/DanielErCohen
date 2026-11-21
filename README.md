@@ -1,6 +1,6 @@
 # Hi, I'm Daniel
 
-I'm a product lead with years of experience in B2B and B2C product management, building with AI since November 2024 for my work and my life at home. These are the product management tools I built and use, free to share. Each page says what its tool fixes and how to start. Most have a prompt that adapts the tool to your role, tone and tools.
+I'm a product lead with years of experience in B2B and B2C product management, building with AI since Nov '24 for my work and my life at home. These are the product management tools I built and use, free to share. Each page says what its tool fixes and how to start. Most have a prompt that adapts the tool to your role, tone and tools.
 
 [Browse the tools](https://danielercohen.github.io/ai-pm/toolkit/) · [How I work: nine steps, each with a prompt](https://danielercohen.github.io/ai-pm/principles/cycle.html) · [See the projects](https://danielercohen.github.io/ai-pm/projects/)
 
@@ -20,6 +20,9 @@ The first three are the quickest to try. [All eleven tools](https://danielercohe
 | Start a new project with a brief, kill lines and an owner checklist | [Project start](https://danielercohen.github.io/ai-pm/toolkit/project-start.html) |
 | Keep track of what you promised, with each decision prepared | [Work task board](https://danielercohen.github.io/ai-pm/toolkit/work-task-board.html) |
 | Review your progress from your weekly notes | [Personal development review](https://danielercohen.github.io/ai-pm/toolkit/development-review.html) |
+| Set up Claude Code so it follows your rules | [Claude Code setup](https://danielercohen.github.io/ai-pm/toolkit/claude.html) |
+| Get your PM newsletters as one digest | [Routines](https://danielercohen.github.io/ai-pm/toolkit/routines.html) |
+| Save the pages and podcasts worth keeping to your notes | [Page-saving extension](https://danielercohen.github.io/ai-pm/toolkit/small-builds.html) |
 
 ## Source files
 
