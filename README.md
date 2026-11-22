@@ -8,21 +8,21 @@ I'm a product lead with years of experience in B2B and B2C product management, b
 
 The first three are the quickest to try. [All eleven tools](https://danielercohen.github.io/ai-pm/toolkit/) are in the toolkit.
 
-| If you want to... | Try |
-|---|---|
-| Challenge a product plan | [product-sparring](https://danielercohen.github.io/ai-pm/toolkit/skills.html#product-sparring) |
-| Get a doc challenged by simulated readers | [recipient-panel](https://danielercohen.github.io/ai-pm/toolkit/skills.html#recipient-panel) |
-| Record a decision and the test behind it | [Decision record](https://danielercohen.github.io/ai-pm/toolkit/decision-record.html#start) |
-| Write using rules from your own writing | [Voice skill](https://danielercohen.github.io/ai-pm/toolkit/skills.html#voice) |
-| Keep product notes usable across AI sessions | [Second brain](https://danielercohen.github.io/ai-pm/toolkit/second-brain.html) |
-| Learn from your own meeting transcripts | [Meeting review](https://danielercohen.github.io/ai-pm/toolkit/meeting-review.html) |
-| Tailor a CV to a role | [cv-tailor](https://danielercohen.github.io/ai-pm/toolkit/cv-tailor.html) |
-| Start a new project with a brief, kill lines and an owner checklist | [Project start](https://danielercohen.github.io/ai-pm/toolkit/project-start.html) |
-| Keep track of what you promised, with each decision prepared | [Work task board](https://danielercohen.github.io/ai-pm/toolkit/work-task-board.html) |
-| Review your progress from your weekly notes | [Personal development review](https://danielercohen.github.io/ai-pm/toolkit/development-review.html) |
-| Set up Claude Code so it follows your rules | [Claude Code setup](https://danielercohen.github.io/ai-pm/toolkit/claude.html) |
-| Get your PM newsletters as one digest | [Routines](https://danielercohen.github.io/ai-pm/toolkit/routines.html) |
-| Save the pages and podcasts worth keeping to your notes | [Page-saving extension](https://danielercohen.github.io/ai-pm/toolkit/small-builds.html) |
+| Tool | Area | If you want to... | Try it |
+|---|---|---|---|
+| **product-sparring** | Skills | Challenge a product plan | [Open](https://danielercohen.github.io/ai-pm/toolkit/skills.html#product-sparring) |
+| **recipient-panel** | Skills | Test a doc on simulated readers | [Open](https://danielercohen.github.io/ai-pm/toolkit/skills.html#recipient-panel) |
+| **Decision record** | Template | Record a decision and its test | [Open](https://danielercohen.github.io/ai-pm/toolkit/decision-record.html#start) |
+| **Voice skill** | Skills | Write by rules from your own writing | [Open](https://danielercohen.github.io/ai-pm/toolkit/skills.html#voice) |
+| **Project start** | Setup | Start a project with a brief and kill lines | [Open](https://danielercohen.github.io/ai-pm/toolkit/project-start.html) |
+| **Second brain** | Setup | Keep notes usable across AI sessions | [Open](https://danielercohen.github.io/ai-pm/toolkit/second-brain.html) |
+| **Claude Code setup** | Setup | Make Claude Code follow your rules | [Open](https://danielercohen.github.io/ai-pm/toolkit/claude.html) |
+| **Work task board** | Routines | Track what you promised | [Open](https://danielercohen.github.io/ai-pm/toolkit/work-task-board.html) |
+| **Routines** | Routines | Get your newsletters as one digest | [Open](https://danielercohen.github.io/ai-pm/toolkit/routines.html) |
+| **Meeting review** | Career | Learn from your meeting transcripts | [Open](https://danielercohen.github.io/ai-pm/toolkit/meeting-review.html) |
+| **Personal development review** | Career | Review your week of PM work | [Open](https://danielercohen.github.io/ai-pm/toolkit/development-review.html) |
+| **cv-tailor** | Career | Tailor a CV to a role | [Open](https://danielercohen.github.io/ai-pm/toolkit/cv-tailor.html) |
+| **Page-saving extension** | Small builds | Save pages and podcasts to your notes | [Open](https://danielercohen.github.io/ai-pm/toolkit/small-builds.html) |
 
 ## Source files
 
@@ -35,7 +35,7 @@ The first three are the quickest to try. [All eleven tools](https://danielercohe
 
 ## Side projects
 
-I fell in love with AI in Nov '24 and started with an AI-led recipe app and meal planner. Here are a handful of the projects that came after.
+In Nov '24 I built my first app, a recipe app and meal planner, by prompting an AI coding tool page by page. I had no coding background. Five projects came after.
 
 - [Second brain](https://danielercohen.github.io/ai-pm/projects/second-brain.html), the notes vault I use every day. The empty scaffold is in how-i-work.
 - [Sparktale](https://danielercohen.github.io/ai-pm/projects/sparktale.html), personalized printed children's books, live at [sparktale.ai](https://sparktale.ai).
