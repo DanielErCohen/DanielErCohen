@@ -31,6 +31,7 @@ The first three are the quickest to try. [All eleven tools](https://danielercohe
 - [project-start](https://github.com/DanielErCohen/project-start) holds the Project start template: the interview, a core every project gets, 14 modules, an installer and a verify script.
 - [work-task-board](https://github.com/DanielErCohen/work-task-board) holds the Work task board kit: the page, the setup instructions, the hourly job, the scripts and a made-up sample.
 - [ai-pm](https://github.com/DanielErCohen/ai-pm) holds the site: tool pages, the nine steps and the principles behind my choices.
+- [fun-stuff](https://github.com/DanielErCohen/fun-stuff) holds two things I built for fun, free to copy: Movie Night and Couch Kart.
 
 ## Side projects
 
@@ -41,6 +42,13 @@ I fell in love with AI in Nov '24 and started with an AI-led recipe app and meal
 - [LandMyCV](https://danielercohen.github.io/ai-pm/projects/landmycv.html), improves a CV and tailors it to a job description. Online, development paused. The steps continue in cv-tailor.
 - [Parapet](https://danielercohen.github.io/ai-pm/projects/parapet.html), pre-bid software for contractors that I stopped in Sep '26. The write-up explains the tests and limits.
 - [Wellness Coach](https://danielercohen.github.io/ai-pm/projects/wellness-coach.html), one iPhone app for your wellness activities, driven by conversation. Work in progress, started in Oct '26.
+
+## Fun stuff
+
+Two small things I built for fun. Both are in [fun-stuff](https://github.com/DanielErCohen/fun-stuff) to copy.
+
+- [Movie Night](https://danielercohen.github.io/ai-pm/personal/#movie-night), a page for two people to choose what to watch, with a demo on a made-up list.
+- [Couch Kart](https://danielercohen.github.io/ai-pm/personal/#couch-kart), an original two-player kart racer built as a Super Nintendo game.
 
 ## About and contact
 
