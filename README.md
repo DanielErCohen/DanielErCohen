@@ -6,7 +6,7 @@ I'm a product lead with years of experience in B2B and B2C product management, b
 
 ## Start with a task
 
-The first three are the quickest to try. [All eleven tools](https://danielercohen.github.io/ai-pm/toolkit/) are in the toolkit.
+The first three are the quickest to try. The [toolkit](https://danielercohen.github.io/ai-pm/toolkit/) has eleven tool pages; the three skills here share one.
 
 | Tool | Area | If you want to... | Try it |
 |---|---|---|---|
