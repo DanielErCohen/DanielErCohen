@@ -52,7 +52,7 @@ Two small things I built for fun. Both are in [fun-stuff](https://github.com/Dan
 
 ## About and contact
 
-I share [how I organize my second brain](https://danielercohen.github.io/ai-pm/personal/), with a folder map in four parts (projects, areas, resources, archive), a template to borrow and a small reading selection.
+I share [how I organize my second brain](https://danielercohen.github.io/ai-pm/personal/#second-brain), with a folder map in four parts (projects, areas, resources, archive), a template to borrow and a small reading selection.
 
 [Message me on LinkedIn](https://www.linkedin.com/in/danielercohen) about a tool, feedback or a plan you want to talk through.
 
