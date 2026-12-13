@@ -39,7 +39,7 @@ In Nov '24 I built my first app, a recipe app and meal planner, by prompting an 
 
 - [Second brain](https://danielercohen.github.io/ai-pm/projects/second-brain.html), the notes vault I use every day. The empty scaffold is in how-i-work.
 - [Sparktale](https://danielercohen.github.io/ai-pm/projects/sparktale.html), personalized printed children's books, live at [sparktale.ai](https://sparktale.ai).
-- [LandMyCV](https://danielercohen.github.io/ai-pm/projects/landmycv.html), improves a CV and tailors it to a job description. Online, development paused. The steps continue in cv-tailor.
+- [LandMyCV](https://danielercohen.github.io/ai-pm/projects/landmycv.html), improves a CV and tailors it to a job description. Paused. The steps continue in cv-tailor.
 - [Parapet](https://danielercohen.github.io/ai-pm/projects/parapet.html), pre-bid software for contractors that I stopped in Sep '26. The write-up explains the tests and limits.
 - [Wellness Coach](https://danielercohen.github.io/ai-pm/projects/wellness-coach.html), one iPhone app for your wellness activities, driven by conversation. Work in progress, started in Oct '26.
 
