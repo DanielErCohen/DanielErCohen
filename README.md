@@ -6,7 +6,7 @@ I'm a product lead with years of experience in B2B and B2C product management, b
 
 ## Start with a task
 
-The first three are the quickest to try. The [toolkit](https://danielercohen.github.io/ai-pm/toolkit/) has eleven tool pages; the three skills here share one.
+The first three are the quickest to try. The [toolkit](https://danielercohen.github.io/ai-pm/toolkit/) has twelve tool pages; the three skills here share one.
 
 | Tool | Area | If you want to... | Try it |
 |---|---|---|---|
@@ -18,6 +18,7 @@ The first three are the quickest to try. The [toolkit](https://danielercohen.git
 | **Second brain** | Setup | Keep notes usable across AI sessions | [Open](https://danielercohen.github.io/ai-pm/toolkit/second-brain.html) |
 | **Claude Code setup** | Setup | Make Claude Code follow your rules | [Open](https://danielercohen.github.io/ai-pm/toolkit/claude.html) |
 | **Work task board** | Routines | Track what you promised | [Open](https://danielercohen.github.io/ai-pm/toolkit/work-task-board.html) |
+| **QA from a recording** | Skills | Turn a screen recording of your app into issues | [Open](https://danielercohen.github.io/ai-pm/toolkit/qa-from-recording.html) |
 | **Routines** | Routines | Get your newsletters as one digest | [Open](https://danielercohen.github.io/ai-pm/toolkit/routines.html) |
 | **Meeting review** | Career | Learn from your meeting transcripts | [Open](https://danielercohen.github.io/ai-pm/toolkit/meeting-review.html) |
 | **Personal development review** | Career | Review your week of PM work | [Open](https://danielercohen.github.io/ai-pm/toolkit/development-review.html) |
