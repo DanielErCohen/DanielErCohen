@@ -36,10 +36,11 @@ The first three are the quickest to try. The [toolkit](https://danielercohen.git
 
 ## Side projects
 
-In Nov '24 I built my first app, a recipe app and meal planner, by prompting an AI coding tool page by page. I had no coding background. Five projects came after.
+In Nov '24 I built my first app, a recipe app and meal planner, by prompting an AI coding tool page by page. I had no coding background. Six projects came after.
 
 - [Second brain](https://danielercohen.github.io/ai-pm/projects/second-brain.html), the notes vault I use every day. The empty scaffold is in how-i-work.
 - [Sparktale](https://danielercohen.github.io/ai-pm/projects/sparktale.html), personalized printed children's books, live at [sparktale.ai](https://sparktale.ai).
+- [Sparkee Games](https://danielercohen.github.io/ai-pm/projects/sparkee-games.html), eight calm puzzle and card games in one app with no ads, live on the [App Store](https://apps.apple.com/app/id6843934887).
 - [LandMyCV](https://danielercohen.github.io/ai-pm/projects/landmycv.html), improves a CV and tailors it to a job description. Paused. The steps continue in cv-tailor.
 - [Parapet](https://danielercohen.github.io/ai-pm/projects/parapet.html), pre-bid software for contractors that I stopped in Sep '26. The write-up explains the tests and limits.
 - [Wellness Coach](https://danielercohen.github.io/ai-pm/projects/wellness-coach.html), one iPhone app for your wellness activities, driven by conversation. Work in progress, started in Oct '26.
