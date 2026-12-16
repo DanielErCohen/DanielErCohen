@@ -1,12 +1,12 @@
 # Hi, I'm Daniel
 
-I'm a product lead with years of experience in B2B and B2C product management, building with AI since Nov '24 for my work and my life at home. These are the product management tools I built and use, free to share. Each page says what its tool fixes and how to start. Most have a prompt that adapts the tool to your role, tone and tools.
+I'm a product lead with years of experience in B2B and B2C product management, building with AI since Nov '24 for my work and my life at home. These are the product management tools I built and use, free to share. Most have a prompt that adapts the tool to your role, tone and tools.
 
 [Browse the tools](https://danielercohen.github.io/ai-pm/toolkit/) · [How I work: nine steps, each with a prompt](https://danielercohen.github.io/ai-pm/principles/cycle.html) · [See the projects](https://danielercohen.github.io/ai-pm/projects/)
 
 ## Start with a task
 
-The first three are the quickest to try. The [toolkit](https://danielercohen.github.io/ai-pm/toolkit/) has 14 tools on 12 pages.
+The first three are the quickest to try. The [toolkit](https://danielercohen.github.io/ai-pm/toolkit/) has twelve tool pages. The table has 14 rows because three skills share one page.
 
 | Tool | Area | If you want to... | Try it |
 |---|---|---|---|
@@ -40,10 +40,10 @@ In Nov '24 I built my first app, a recipe app and meal planner, by prompting an 
 
 - [Second brain](https://danielercohen.github.io/ai-pm/projects/second-brain.html), the notes vault I use every day. The empty scaffold is in how-i-work.
 - [Sparktale](https://danielercohen.github.io/ai-pm/projects/sparktale.html), personalized printed children's books, live at [sparktale.ai](https://sparktale.ai).
-- [Sparkee Games](https://danielercohen.github.io/ai-pm/projects/sparkee-games.html), eight calm puzzle and card games in one app with no ads, live on the [App Store](https://apps.apple.com/app/id6843934887).
+- [Sparkee Games](https://danielercohen.github.io/ai-pm/projects/sparkee-games.html), eight puzzle and card games in one app, no ads, live on the [App Store](https://apps.apple.com/app/id6843934887).
+- [Wellness Coach](https://danielercohen.github.io/ai-pm/projects/wellness-coach.html), one iPhone app for your wellness activities, driven by conversation. Work in progress, started in Oct '26.
 - [LandMyCV](https://danielercohen.github.io/ai-pm/projects/landmycv.html), improves a CV and tailors it to a job description. Paused. The steps continue in cv-tailor.
 - [Parapet](https://danielercohen.github.io/ai-pm/projects/parapet.html), pre-bid software for contractors that I stopped in Sep '26. The write-up explains the tests and limits.
-- [Wellness Coach](https://danielercohen.github.io/ai-pm/projects/wellness-coach.html), one iPhone app for your wellness activities, driven by conversation. Work in progress, started in Oct '26.
 
 ## Fun stuff
 
